@@ -8,7 +8,7 @@ I'm a Software Engineer at [Jigyasha Career Counselling](https://jigyasha.in), w
 
 I like taking an idea from trained model to usable product. My own projects cover pose-based cricket analysis and audio analysis for automatic music mixing.
 
-[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [Portfolio](https://vickybanjari.github.io/vicky-website/)
+[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/)
 
 ## Featured projects
 
@@ -20,9 +20,9 @@ Upload a batting video and get the shot type, joint angles, a technique score an
 - 60.8% validation accuracy across 10 shot types, on a balanced dataset of 1,750 clips
 - FastAPI backend serving a React dashboard and a Flutter app
 
-**Status:** Ongoing, working prototype · **Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Flutter, Docker · [Model results demo](https://vickybanjari.github.io/vicky-website/#cricket)
+**Status:** Ongoing, working prototype · **Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Flutter, Docker
 
-<a href="https://github.com/ViCkYbanjari/Sports-Talent-Assessment"><img src="https://raw.githubusercontent.com/ViCkYbanjari/Sports-Talent-Assessment/main/docs/images/dashboard.png" alt="AI Cricket Coach dashboard" width="640"></a>
+<a href="https://github.com/ViCkYbanjari/Sports-Talent-Assessment"><img src="assets/ai-cricket-coach.png" alt="AI Cricket Coach dashboard" width="640"></a>
 
 ### [AutoMix AI](https://github.com/ViCkYbanjari/Clock_Bit)
 
@@ -32,11 +32,11 @@ A local music player that analyses your songs and mixes them like a DJ.
 - Dual-deck Web Audio engine with 3-band EQ and equal-power crossfading
 - 36 backend tests covering the API, audio analysis and mix planning
 
-**Status:** Ongoing, working prototype · **Built with:** TypeScript, React, Web Audio API, Python, FastAPI, librosa, SQLite · [Transition scoring demo](https://vickybanjari.github.io/vicky-website/#automix)
+**Status:** Ongoing, working prototype · **Built with:** TypeScript, React, Web Audio API, Python, FastAPI, librosa, SQLite
 
-<a href="https://github.com/ViCkYbanjari/Clock_Bit"><img src="https://raw.githubusercontent.com/ViCkYbanjari/Clock_Bit/main/docs/images/dj-studio.png" alt="AutoMix AI DJ Studio" width="640"></a>
+<a href="https://github.com/ViCkYbanjari/Clock_Bit"><img src="assets/automix-ai.png" alt="AutoMix AI DJ Studio" width="640"></a>
 
-### [ShopLedger invoice fix](https://github.com/ViCkYbanjari/ShopLedger)
+### [ShopLedger invoice fix](https://github.com/ViCkYbanjari/ShopLedger/tree/fix/invoice-gst-mismatch)
 
 A bug fix in an unfamiliar legacy Node.js billing app, from a workshop. Invoices showed different GST and totals from what the customer had paid. I made invoices use the same pricing rules as checkout and added five tests.
 
@@ -76,4 +76,4 @@ Software engineering, AI/ML, computer vision and full-stack application developm
 
 ## Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [GitHub](https://github.com/ViCkYbanjari) · [Portfolio](https://vickybanjari.github.io/vicky-website/)
+[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [GitHub](https://github.com/ViCkYbanjari)
