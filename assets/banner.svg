@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Girish Banjari. Software Engineer, AI/ML and Computer Vision, Full-Stack Developer">
+  <rect width="1200" height="280" rx="14" fill="#0b1524"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="136" font-size="62" font-weight="700" fill="#f1f6fb">Girish Banjari</text>
+    <text x="66" y="184" font-size="25" fill="#a9bdd1">Software Engineer</text>
+    <text x="66" y="218" font-size="25" fill="#5fd0c5">AI/ML &amp; Computer Vision, Full-Stack Development</text>
+  </g>
+  <!-- Batting pose drawn as detected landmarks -->
+  <g fill="none" stroke="#3f8fd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M938 92 990 104M938 92 914 132 958 156M990 104 1002 142 962 160M938 92 950 170M990 104 988 172M950 170 988 172M950 170 912 206 922 250M988 172 1024 206 1052 250"/>
+    <path d="M960 158 1058 58" stroke="#5fd0c5" stroke-width="9"/>
+  </g>
+  <circle cx="962" cy="56" r="19" fill="none" stroke="#3f8fd6" stroke-width="4"/>
+  <g fill="#f1f6fb">
+    <circle cx="938" cy="92" r="6"/><circle cx="990" cy="104" r="6"/><circle cx="914" cy="132" r="6"/><circle cx="1002" cy="142" r="6"/><circle cx="960" cy="158" r="6"/><circle cx="950" cy="170" r="6"/><circle cx="988" cy="172" r="6"/><circle cx="912" cy="206" r="6"/><circle cx="1024" cy="206" r="6"/><circle cx="922" cy="250" r="6"/><circle cx="1052" cy="250" r="6"/>
+  </g>
+</svg>
