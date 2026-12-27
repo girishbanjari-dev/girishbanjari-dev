@@ -12,7 +12,7 @@ I like taking an idea from trained model to usable product. My own projects cove
 
 ## Featured projects
 
-### [AI Cricket Coach](https://github.com/ViCkYbanjari/Sports-Talent-Assessment)
+### [AI Cricket Coach](https://github.com/girishbanjari-dev/Sports-Talent-Assessment)
 
 Upload a batting video and get the shot type, joint angles, a technique score and a skeleton overlay.
 
@@ -22,9 +22,9 @@ Upload a batting video and get the shot type, joint angles, a technique score an
 
 **Status:** Ongoing, working prototype · **Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Flutter, Docker
 
-<a href="https://github.com/ViCkYbanjari/Sports-Talent-Assessment"><img src="assets/ai-cricket-coach.png" alt="AI Cricket Coach dashboard" width="640"></a>
+<a href="https://github.com/girishbanjari-dev/Sports-Talent-Assessment"><img src="assets/ai-cricket-coach.png" alt="AI Cricket Coach dashboard" width="640"></a>
 
-### [AutoMix AI](https://github.com/ViCkYbanjari/Clock_Bit)
+### [AutoMix AI](https://github.com/girishbanjari-dev/Clock_Bit)
 
 A local music player that analyses your songs and mixes them like a DJ.
 
@@ -34,15 +34,15 @@ A local music player that analyses your songs and mixes them like a DJ.
 
 **Status:** Ongoing, working prototype · **Built with:** TypeScript, React, Web Audio API, Python, FastAPI, librosa, SQLite
 
-<a href="https://github.com/ViCkYbanjari/Clock_Bit"><img src="assets/automix-ai.png" alt="AutoMix AI DJ Studio" width="640"></a>
+<a href="https://github.com/girishbanjari-dev/Clock_Bit"><img src="assets/automix-ai.png" alt="AutoMix AI DJ Studio" width="640"></a>
 
-### [ShopLedger invoice fix](https://github.com/ViCkYbanjari/ShopLedger/tree/fix/invoice-gst-mismatch)
+### [ShopLedger invoice fix](https://github.com/girishbanjari-dev/ShopLedger/tree/fix/invoice-gst-mismatch)
 
 A bug fix in an unfamiliar legacy Node.js billing app, from a workshop. Invoices showed different GST and totals from what the customer had paid. I made invoices use the same pricing rules as checkout and added five tests.
 
 **Status:** Completed · **Built with:** Node.js, Express
 
-### [Campus Yatra](https://github.com/ViCkYbanjari/clg-campus)
+### [Campus Yatra](https://github.com/girishbanjari-dev/clg-campus)
 
 A Flutter prototype for everyday college tasks, with Firebase sign-in and gate pass requests over WhatsApp. Most screens use sample data.
 
@@ -70,10 +70,10 @@ Software engineering, AI/ML, computer vision and full-stack application developm
 
 ## GitHub activity
 
-<img src="https://raw.githubusercontent.com/ViCkYbanjari/ViCkYbanjari/output/stats.svg" alt="Contributions in the last year and most-used languages" width="100%">
+<img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stats.svg" alt="Contributions in the last year and most-used languages" width="100%">
 
-<img src="https://raw.githubusercontent.com/ViCkYbanjari/ViCkYbanjari/output/github-contribution-grid-snake-dark.svg" alt="Contribution calendar animation" width="100%">
+<img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution calendar animation" width="100%">
 
 ## Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [GitHub](https://github.com/ViCkYbanjari)
+[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [GitHub](https://github.com/girishbanjari-dev)
