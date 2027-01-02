@@ -148,9 +148,13 @@ def fetch(login, token):
             name = edge["node"]["name"]
             if name not in SKIP_LANGUAGES:
                 totals[name] = totals.get(name, 0) + edge["size"]
-    with urllib.request.urlopen(user["avatarUrl"], timeout=30) as response:
-        kind = response.headers.get_content_type()
-        avatar = f"data:{kind};base64,{base64.b64encode(response.read()).decode()}"
+    portrait = HERE / "portrait.jpg"  # delete this file to use the GitHub avatar instead
+    if portrait.exists():
+        kind, picture = "image/jpeg", portrait.read_bytes()
+    else:
+        with urllib.request.urlopen(user["avatarUrl"], timeout=30) as response:
+            kind, picture = response.headers.get_content_type(), response.read()
+    avatar = f"data:{kind};base64,{base64.b64encode(picture).decode()}"
     return {
         "total": calendar["totalContributions"],
         "weeks": [[(d["date"], d["contributionCount"]) for d in w["contributionDays"]] for w in calendar["weeks"]],
