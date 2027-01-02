@@ -1,79 +1,51 @@
-<img src="assets/banner.svg" alt="Girish Banjari: Software Engineer, AI/ML and Computer Vision, Full-Stack Development" width="100%">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/header.svg" width="100%" alt="Girish Banjari, Software Engineer at Jigyasha Career Counselling. AI/ML, computer vision and full-stack development.">
+</p>
 
-# Hi, I'm Girish Banjari
+<p align="center">
+  <a href="https://www.linkedin.com/in/girish-banjari-83b9a2315/"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-linkedin.svg" width="19%" alt="LinkedIn"></a>
+  <a href="https://github.com/girishbanjari-dev?tab=repositories"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-github.svg" width="19%" alt="GitHub repositories"></a>
+</p>
 
-**Software Engineer | AI/ML & Computer Vision | Full-Stack Developer**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/about.svg" width="100%" alt="About me: Software Engineer at Jigyasha Career Counselling and B.Tech Computer Science student, 2023 to 2027">
+</p>
 
-I'm a Software Engineer at [Jigyasha Career Counselling](https://jigyasha.in), working on its web, mobile and backend software, and a B.Tech Computer Science and Engineering student at Columbia Institute of Engineering & Technology (CSVTU).
+<p align="center">
+  <a href="https://github.com/girishbanjari-dev/Sports-Talent-Assessment"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/project-cricket.svg" width="49%" alt="AI Cricket Coach: shot type, joint angles and a technique score from a batting video"></a>
+  <a href="https://github.com/girishbanjari-dev/Clock_Bit"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/project-automix.svg" width="49%" alt="AutoMix AI: mixes your own music library like a DJ"></a>
+  <a href="https://github.com/girishbanjari-dev/mechanical-time"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/project-watch.svg" width="49%" alt="Mechanical Time: a scroll-driven 3D film of a mechanical watch"></a>
+  <a href="https://github.com/girishbanjari-dev/ShopLedger/tree/fix/invoice-gst-mismatch"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/project-shopledger.svg" width="49%" alt="ShopLedger fix: corrected GST on invoices in a legacy billing app"></a>
+</p>
 
-I like taking an idea from trained model to usable product. My own projects cover pose-based cricket analysis and audio analysis for automatic music mixing.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/model.svg" width="100%" alt="AI Cricket Coach results: 60.8% validation accuracy across 10 batting shots">
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stack.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, Dart, PHP, React, Next.js, PyTorch, MediaPipe, OpenCV, FastAPI, Node.js, Flutter, Firebase, Three.js, Docker and more">
+</p>
 
-## Featured projects
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stats.svg" width="49%" alt="GitHub activity">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/languages.svg" width="49%" alt="Most-used languages">
+</p>
 
-### [AI Cricket Coach](https://github.com/girishbanjari-dev/Sports-Talent-Assessment)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/calendar.svg" width="100%" alt="Contribution calendar for the last year">
+</p>
 
-Upload a batting video and get the shot type, joint angles, a technique score and a skeleton overlay.
+<details>
+<summary><b>Project details in text</b></summary>
 
-- Pipeline from MediaPipe pose landmarks (132 values per frame) into a PyTorch BiLSTM with attention
-- 60.8% validation accuracy across 10 shot types, on a balanced dataset of 1,750 clips
-- FastAPI backend serving a React dashboard and a Flutter app
+**[AI Cricket Coach](https://github.com/girishbanjari-dev/Sports-Talent-Assessment)** (working prototype). MediaPipe pose landmarks feed a PyTorch BiLSTM with attention that recognises 10 batting shots, with 60.8% validation accuracy on a balanced dataset of 1,750 clips. A FastAPI backend serves a React dashboard and a Flutter app.
 
-**Status:** Ongoing, working prototype · **Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Flutter, Docker
+**[AutoMix AI](https://github.com/girishbanjari-dev/Clock_Bit)** (working prototype). Analyses tempo, beats, key, loudness, singing and song sections, then plays beat-matched transitions in the browser. 190 automated tests across the Python backend and the TypeScript audio engine.
 
-<a href="https://github.com/girishbanjari-dev/Sports-Talent-Assessment"><img src="assets/ai-cricket-coach.png" alt="AI Cricket Coach dashboard" width="640"></a>
+**[Mechanical Time](https://github.com/girishbanjari-dev/mechanical-time)**. A 3D watch built with Next.js, React Three Fiber and GSAP. A solver drives every gear from its tooth count, and the hands show your local time.
 
-### [AutoMix AI](https://github.com/girishbanjari-dev/Clock_Bit)
+**[ShopLedger invoice fix](https://github.com/girishbanjari-dev/ShopLedger/tree/fix/invoice-gst-mismatch)** (workshop exercise, completed). Made invoices use the same pricing rules as checkout and added five tests.
 
-A local music player that analyses your songs and mixes them like a DJ.
+**[Campus Yatra](https://github.com/girishbanjari-dev/clg-campus)** (experimental). A Flutter prototype for everyday college tasks, mostly with sample data.
 
-- Detects tempo, key, energy and vocals, then scores any two tracks on five weighted factors
-- Dual-deck Web Audio engine with 3-band EQ and equal-power crossfading
-- 36 backend tests covering the API, audio analysis and mix planning
-
-**Status:** Ongoing, working prototype · **Built with:** TypeScript, React, Web Audio API, Python, FastAPI, librosa, SQLite
-
-<a href="https://github.com/girishbanjari-dev/Clock_Bit"><img src="assets/automix-ai.png" alt="AutoMix AI DJ Studio" width="640"></a>
-
-### [ShopLedger invoice fix](https://github.com/girishbanjari-dev/ShopLedger/tree/fix/invoice-gst-mismatch)
-
-A bug fix in an unfamiliar legacy Node.js billing app, from a workshop. Invoices showed different GST and totals from what the customer had paid. I made invoices use the same pricing rules as checkout and added five tests.
-
-**Status:** Completed · **Built with:** Node.js, Express
-
-### [Campus Yatra](https://github.com/girishbanjari-dev/clg-campus)
-
-A Flutter prototype for everyday college tasks, with Firebase sign-in and gate pass requests over WhatsApp. Most screens use sample data.
-
-**Status:** Experimental · **Built with:** Flutter, Dart, Firebase Authentication
-
-## Technical skills
-
-Skills in **bold** are used in the public projects above.
-
-| | |
-|---|---|
-| **Languages** | **Python**, **TypeScript**, **JavaScript**, **Dart**, PHP |
-| **Frontend** | **React.js**, **HTML**, **CSS**, Next.js, Bootstrap |
-| **Backend** | **FastAPI**, **Node.js**, **REST APIs**, PHP |
-| **Mobile** | **Flutter**, **Firebase** |
-| **AI/ML** | **PyTorch**, **MediaPipe**, **OpenCV**, **BiLSTM and attention**, **computer vision** |
-| **Databases** | **SQLite**, MySQL, Firebase |
-| **Developer tools** | **Git**, **GitHub**, **Docker**, Linux, WSL, ERPNext, Frappe Framework |
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,dart,react,fastapi,nodejs,flutter,firebase,pytorch,opencv,docker&theme=dark" alt="Python, TypeScript, JavaScript, Dart, React, FastAPI, Node.js, Flutter, Firebase, PyTorch, OpenCV and Docker icons">
-
-## Current focus
-
-Software engineering, AI/ML, computer vision and full-stack application development.
-
-## GitHub activity
-
-<img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stats.svg" alt="Contributions in the last year and most-used languages" width="100%">
-
-<img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution calendar animation" width="100%">
-
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/girish-banjari-83b9a2315/) · [GitHub](https://github.com/girishbanjari-dev)
+</details>
