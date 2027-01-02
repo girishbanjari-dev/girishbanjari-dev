@@ -232,7 +232,7 @@ def stack(data):
 def stats(data):
     days = [d for w in data["weeks"] for d in w]
     current, longest = streaks(days)
-    rows = [(data["total"], "contributions in the last year"), (sum(1 for d in days if d[1]), "active days"), (longest, "days, longest streak"), (current, "days, current streak")]
+    rows = [(data["total"], "contributions in the last year"), (sum(1 for d in days if d[1]), "active days"), (longest, "longest streak in days"), (current, "current streak in days")]
     if not current:
         rows.pop()
     parts = [label(24, 40, "GitHub activity", 20, INK, "display")]
