@@ -3,12 +3,44 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/girish-banjari-83b9a2315/"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-linkedin.svg" width="19%" alt="LinkedIn"></a>
-  <a href="https://github.com/girishbanjari-dev?tab=repositories"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-github.svg" width="19%" alt="GitHub repositories"></a>
+  <img src="https://komarev.com/ghpvc/?username=girishbanjari-dev&label=PROFILE%20VIEWS&color=ff8b42&style=flat-square" alt="Profile views">
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/about.svg" width="100%" alt="About me: Software Engineer at Jigyasha Career Counselling and B.Tech Computer Science student, 2023 to 2027">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stack.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, Dart, PHP, React, Next.js, PyTorch, MediaPipe, OpenCV, FastAPI, Node.js, Flutter, Firebase, Three.js, Docker and more">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stats.svg" width="49%" alt="GitHub stats">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/languages.svg" width="49%" alt="Most-used languages">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/streak.svg" width="100%" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/calendar.svg" width="100%" alt="Contribution calendar for the last year">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/activity.svg" width="100%" alt="Contribution activity over the last 60 days">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/trophies.svg" width="100%" alt="Trophy cabinet">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/achievements.svg" width="100%" alt="GitHub achievements">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/results.svg" width="100%" alt="Project results: 60.8% validation accuracy on 10 cricket shots, 190 automated tests in AutoMix AI">
 </p>
 
 <p align="center">
@@ -19,20 +51,12 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/model.svg" width="100%" alt="AI Cricket Coach results: 60.8% validation accuracy across 10 batting shots">
+  <a href="https://www.linkedin.com/in/girish-banjari-83b9a2315/"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-linkedin.svg" width="19%" alt="LinkedIn"></a>
+  <a href="https://github.com/girishbanjari-dev?tab=repositories"><img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/link-github.svg" width="19%" alt="GitHub repositories"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stack.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, Dart, PHP, React, Next.js, PyTorch, MediaPipe, OpenCV, FastAPI, Node.js, Flutter, Firebase, Three.js, Docker and more">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/stats.svg" width="49%" alt="GitHub activity">
-  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/languages.svg" width="49%" alt="Most-used languages">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/calendar.svg" width="100%" alt="Contribution calendar for the last year">
+  <img src="https://raw.githubusercontent.com/girishbanjari-dev/girishbanjari-dev/output/footer.svg" width="100%" alt="Thanks for stopping by. Let us build something.">
 </p>
 
 <details>
